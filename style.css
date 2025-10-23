@@ -1,0 +1,165 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+#logo {
+  min-height: 130px;
+  width: 260px;
+  background-color: #b97a57;
+  display: inline-block;
+  margin-right: 20px;
+}
+#wrapper {
+  padding: 20px;
+  width: 940px;
+  background-color: #ffd9b7;
+  margin: 0px auto;
+}
+#navigation {
+  min-height: 130px;
+  width: 655px;
+  background-color: #ff7f27;
+  display: inline-block;
+  margin-right: 1px;
+}
+#main_content {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  min-height: 250px;
+  width: 880px;
+  background-color: #880015;
+  padding: 30px;
+}
+#about {
+  min-height: 250px;
+  width: 650px;
+  background-color: #ffaec9;
+  display: inline-block;
+  vertical-align: top;
+  margin-top: 1px;
+}
+#advertisement {
+  min-height: 200px;
+  width: 155px;
+  background-color: #c8bfe7;
+  vertical-align: top;
+  display: inline-block;
+  margin-left: 62px;
+}
+.sponsors {
+  min-height: 65px;
+  width: 310px;
+  background-color: #ffff88;
+  display: inline-block;
+}
+
+/* pc */
+@media (min-width: 1024px) and (max-height: 600px) {
+  #wrapper {
+    width: 940px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  #logo {
+    width: 260px;
+  }
+
+  #navigation {
+    width: 655px;
+  }
+
+  #main_content {
+    width: 880px;
+    padding: 30px;
+  }
+
+  #about {
+    width: 650px;
+  }
+
+  #advertisement {
+    display: inline-block;
+  }
+
+  .sponsors {
+    width: 310px;
+  }
+}
+
+/* mobile */
+@media (max-width: 480px) {
+  #wrapper {
+    width: 100%;
+    padding: 10px;
+    margin: 0;
+  }
+
+  #logo,
+  #navigation {
+    display: flex;
+    width: 100%;
+    margin-right: 0;
+    min-height: 100px;
+  }
+
+  #main_content {
+    width: 93%;
+    padding: 15px;
+  }
+
+  #about {
+    width: 100%;
+  }
+
+  #advertisement {
+    display: none;
+  }
+
+  .sponsors {
+    width: 98%;
+    margin-bottom: 10px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 1023px) {
+  #wrapper {
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+  }
+
+  #logo {
+    width: 30%;
+
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+
+  #navigation {
+    width: 60%;
+
+    margin-right: 0px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+
+  #main_content {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #about {
+    width: 100%;
+  }
+
+  #advertisement {
+    display: none;
+  }
+
+  .sponsors {
+    width: 47%;
+    margin: 1%;
+  }
+}
